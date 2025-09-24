@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Membuat Form</title>
+
+  <!-- CSS di sini -->
+  <style>
+    body {
+      background-color: gray;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    form {
+      background: rgb(202, 196, 196);
+      padding: 20px;
+      border-radius: 10px;
+      width: 400px;
+    }
+
+    fieldset {
+      border: 3px solid black;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 15px;
+    }
+
+    legend {
+      font-weight: bold;
+      color: black;
+      padding: 0 5px;
+    }
+
+    table {
+      width: 100%;
+      height: 100%;
+      border-collapse: collapse;
+    }
+
+    td {
+      padding: 5px;
+      vertical-align: top;
+    }
+
+    button[type="submit"],
+    button[type="reset"] {
+      background-color: rgb(141, 130, 130);
+      border: none;
+      border-radius: 8px;
+      padding: 8px 15px;
+      cursor: pointer;
+      margin-right: 10px;
+    }
+
+    button[type="submit"]:hover,
+    button[type="reset"]:hover {
+      background-color: rgb(110, 100, 100);
+      color: white;
+    }
+
+  </style>
+</head>
+
+<body>
+  <form action="#" method="post">
+
+    <!-- Bagian Akun -->
+    <fieldset>
+      <legend>Akun</legend>
+      <table>
+        <tr>
+          <td>Username</td>
+          <td><input type="text" name="username" placeholder="Masukan Username"></td>
+        </tr>
+
+        <tr>
+          <td>Password</td>
+          <td><input type="password" name="password" placeholder="Minimal 8 Karakter"></td>
+        </tr>
+
+        <tr>
+          <td>Konfirmasi Password</td>
+          <td><input type="password" name="konfirmasi_password"></td>
+        </tr>
+      </table>
+    </fieldset>
+
+    <!-- Bagian Data -->
+    <fieldset>
+      <legend>Biodata</legend>
+      <table>
+        <tr>
+          <td>Nama</td>
+          <td><input type="text" name="nama" placeholder="Nama Lengkap"></td>
+        </tr>
+
+        <tr>
+          <td>Jenis Kelamin</td>
+          <td>
+            <input type="radio" name="jk" value="laki-laki">Laki-laki<br>
+            <input type="radio" name="jk" value="perempuan">Perempuan
+          </td>
+        </tr>
+
+        <tr>
+          <td>Alamat</td>
+          <td>
+            <textarea name="alamat" rows="4" placeholder="Masukan Alamat Lengkap"></textarea>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Program Studi</td>
+          <td>
+            <select>
+              <option value="">-- Pilih Prodi --</option>
+              <option value="TI">Teknologi Informasi</option>
+              <option value="SI">Sistem Informasi</option>
+              <option value="TI">Teknik Informatika</option>
+              <option value="ILKOM">Ilmu Komputer</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Informasi Yang Disukai</td>
+          <td>
+            <input type="checkbox" name="info" value="olahraga"> Olahraga<br>
+            <input type="checkbox" name="info" value="traveling"> Traveling<br>
+            <input type="checkbox" name="info" value="fashion"> Fashion<br>
+            <input type="checkbox" name="info" value="film"> Film <br>
+            <input type="checkbox" name="info" value="kesehatan"> Kesehatan<br>
+          </td>
+        </tr>
+      </table>
+    </fieldset>
+    <button style="margin-left: 20px; margin-top: 10px;" type="submit"><b>Daftar</b></button>
+    <button type="reset"><b>Reset</b></button>
+  </form>
+</body>
+
+</html>
